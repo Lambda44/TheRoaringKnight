@@ -40,6 +40,7 @@ public class TitanSweep extends AbstractEasyCard {
         playAudioV(ProAudio.TITANSWEEP, 1.5f);
         vfx(new SweepEffect());
         applyToSelf(new TitanPower(p(), 1));
+        blck();
         for (AbstractMonster mo : getEnemies()) {
             applyToEnemy(mo, new SwoonPower(mo));
         }
