@@ -22,10 +22,10 @@ public class Nullify extends AbstractEasyCard {
     public final static String ID = makeID("Nullify");
 
     public Nullify() {
-        super(ID, 2, CardType.ATTACK, CardRarity.RARE, CardTarget.ENEMY);
-        baseDamage = 14;
+        super(ID, 1, CardType.ATTACK, CardRarity.RARE, CardTarget.ENEMY);
+        baseDamage = 9;
         this.baseMagicNumber = 8;
-        this.baseSecondMagic = 16;
+        this.baseSecondMagic = 12;
         PurgeField.purge.set(this, true);
         this.tags.add(RKMod.WINDUP);
     }
@@ -50,7 +50,7 @@ public class Nullify extends AbstractEasyCard {
 
     @Override
     public void upp() {
-        upgradeDamage(4);
-        upgradeSecondMagic(9);
+        upgradeDamage(3);
+        upgradeSecondMagic(8);
     }
 }

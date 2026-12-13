@@ -17,7 +17,7 @@ public class StarBlast extends AbstractEasyCard {
 
     public StarBlast() {
         super(ID, 2, CardType.ATTACK, CardRarity.COMMON, CardTarget.ENEMY);
-        baseDamage = 6;
+        baseDamage = 8;
         this.baseMagicNumber = 1;
         this.tags.add(RKMod.HAND);
     }

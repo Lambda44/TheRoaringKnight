@@ -110,7 +110,7 @@
   },
   "${ModID}:TitanSweep": {
     "NAME": "Titan Sweep",
-    "DESCRIPTION": "${ModID}:Titan. NL Apply ${ModID}:Swoon to ALL enemies. NL ${ModID}:Darkness !M!: Apply ${ModID}:Swoon to ALL enemies."
+    "DESCRIPTION": "${ModID}:Titan. NL Gain !B! Block. NL Apply ${ModID}:Swoon to ALL enemies. NL ${ModID}:Darkness !M!: Apply ${ModID}:Swoon to ALL enemies."
   },
   "${ModID}:KnifeDance": {
     "NAME": "Knife Dance",
@@ -156,7 +156,7 @@
   },
   "${ModID}:ShadowMantle": {
     "NAME": "Shadow Mantle",
-    "DESCRIPTION": "${ModID}:Shadow. NL Gain !B! Block. NL Dexterity affects this card !M! times."
+    "DESCRIPTION": "Retain. NL ${ModID}:Shadow. NL Gain !B! Block. NL Dexterity affects this card !M! times."
   },
   "${ModID}:SwordRing": {
     "NAME": "Sword Ring",
@@ -198,7 +198,7 @@
   },
   "${ModID}:SOULGrip": {
     "NAME": "SOUL Grip",
-    "DESCRIPTION": "Gain !B! Block. NL Apply ${ModID}:Swoon !M! times, then increase this number by !${ModID}:m2! this combat."
+    "DESCRIPTION": "Gain !B! Block. NL Apply ${ModID}:Swoon !M! times."
   },
   "${ModID}:Colossus": {
     "NAME": "Colossus",
@@ -280,7 +280,8 @@
   },
   "${ModID}:RevolvingWorld": {
     "NAME": "Revolving World",
-    "DESCRIPTION": "At the end of your turn, apply ${ModID}:Swoon to ALL enemies."
+    "DESCRIPTION": "Draw !M! card. NL At the end of your turn, apply ${ModID}:Swoon to ALL enemies.",
+    "UPGRADE_DESCRIPTION": "Draw !M! cards. NL At the end of your turn, apply ${ModID}:Swoon to ALL enemies."
   },
   "${ModID}:HowlingWind": {
     "NAME": "Howling Wind",

@@ -24,7 +24,7 @@ public class SpinningSlash extends AbstractEasyCard {
 
     public SpinningSlash() {
         super(ID, 1, CardType.ATTACK, CardRarity.COMMON, CardTarget.ENEMY);
-        baseDamage = 6;
+        baseDamage = 5;
         this.baseMagicNumber = 2;
         this.tags.add(RKMod.POINT);
     }

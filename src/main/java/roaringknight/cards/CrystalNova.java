@@ -16,7 +16,7 @@ public class CrystalNova extends AbstractEasyCard {
 
     public CrystalNova() {
         super(ID, 2, CardType.ATTACK, CardRarity.RARE, CardTarget.ALL_ENEMY);
-        baseDamage = 5;
+        baseDamage = 6;
         this.baseMagicNumber = 3;
         PurgeField.purge.set(this, true);
         this.tags.add(RKMod.POINT);

@@ -1,5 +1,6 @@
 package roaringknight.cards;
 
+import com.megacrit.cardcrawl.actions.common.DrawCardAction;
 import com.megacrit.cardcrawl.cards.AbstractCard;
 import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
@@ -17,17 +18,18 @@ public class RevolvingWorld extends AbstractEasyCard {
     public final static String ID = makeID("RevolvingWorld");
 
     public RevolvingWorld() {
-        super(ID, 1, CardType.POWER, CardRarity.RARE, CardTarget.SELF);
+        super(ID, 0, CardType.POWER, CardRarity.RARE, CardTarget.SELF);
         this.baseMagicNumber = 1;
         this.tags.add(RKMod.POINT);
     }
 
     public void use(AbstractPlayer p, AbstractMonster m) {
-        applyToSelf(new RevolvingWorldPower(p, this.baseMagicNumber));
+        atb(new DrawCardAction(p, this.baseMagicNumber));
+        applyToSelf(new RevolvingWorldPower(p, 1));
     }
 
     @Override
     public void upp() {
-        upgradeBaseCost(0);
+        upgradeMagicNumber(1);
     }
 }

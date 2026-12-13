@@ -31,6 +31,7 @@ public class TitanSweep extends AbstractEasyCard {
     public TitanSweep() {
         super(ID, 2, CardType.SKILL, CardRarity.UNCOMMON, CardTarget.ALL_ENEMY);
         this.baseMagicNumber = 6;
+        baseBlock = 5;
         this.tags.add(RKMod.TITAN);
         this.tags.add(RKMod.HAND);
     }
@@ -61,6 +62,7 @@ public class TitanSweep extends AbstractEasyCard {
 
     @Override
     public void upp() {
+        upgradeBlock(1);
         upgradeMagicNumber(-4);
     }
 

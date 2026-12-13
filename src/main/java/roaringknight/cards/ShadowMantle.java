@@ -17,6 +17,7 @@ public class ShadowMantle extends AbstractEasyCard implements StartupCard {
         super(ID, 2, CardType.SKILL, CardRarity.UNCOMMON, CardTarget.SELF);
         baseBlock = 14;
         magicNumber = baseMagicNumber = 4;
+        selfRetain = true;
         this.tags.add(RKMod.SHADOW);
         this.tags.add(RKMod.LAIDBACK);
     }

@@ -17,9 +17,8 @@ public class SOULGrip extends AbstractEasyCard {
 
     public SOULGrip() {
         super(ID, 2, CardType.SKILL, CardRarity.UNCOMMON, CardTarget.ENEMY);
-        baseBlock = 4;
-        this.baseMagicNumber = 2;
-        this.baseSecondMagic = 1;
+        baseBlock = 5;
+        this.baseMagicNumber = 3;
         this.tags.add(RKMod.POINT);
     }
 
@@ -28,12 +27,11 @@ public class SOULGrip extends AbstractEasyCard {
         for (int i = 0; i < this.baseMagicNumber; i++) {
             applyToEnemy(m, new SwoonPower(m));
         }
-        atb(new ModifyMagicAction(this.uuid, this.baseSecondMagic));
     }
 
     @Override
     public void upp() {
-        upgradeBlock(2);
-        upgradeSecondMagic(1);
+        upgradeBlock(3);
+        upgradeMagicNumber(1);
     }
 }
